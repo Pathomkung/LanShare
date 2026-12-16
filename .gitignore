@@ -1,0 +1,16 @@
+# .NET and Visual Studio
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# Release binaries
+/publish/
+
+# Local QA data and output
+__pycache__/
+*.py[cod]
+/qa/shared/
+/qa/*.png
+/qa/ui-url.txt
